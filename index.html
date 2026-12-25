@@ -321,13 +321,14 @@
             <div class="proj__body">
               <div class="proj__name">hdb-resale-price-predictor</div>
               <p class="proj__desc">
-                Predicts Singapore HDB resale flat prices from 245k public transactions, and tests how much
-                distance to the nearest MRT/LRT station helps. Adding it cut XGBoost's mean absolute error
-                by 12% to about $33k (R² 0.95) on unseen 2026 sales.
+                Predicts Singapore HDB resale flat prices from 245k public transactions. Adding distance to
+                the nearest MRT/LRT station cut XGBoost's mean absolute error by 12% to about $33k (R² 0.95)
+                on unseen 2026 sales. Error analysis found growing underprediction of $1M+ flats, and a
+                Streamlit demo gives price estimates with a likely range.
               </p>
               <div class="proj__foot">
                 <div class="proj__tags">
-                  <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>pandas</span><span>OneMap API</span>
+                  <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>pandas</span><span>Streamlit</span><span>OneMap API</span>
                 </div>
                 <span class="proj__status c-green">completed · 2026</span>
               </div>
